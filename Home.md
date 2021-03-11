@@ -11,7 +11,7 @@
 |[회원 로그인](Login)📗|/api/user/login|POST|x|
 |[회원 정보 조회](User_info)📗|/api/t/user/info|GET|o|
 |[회원 정보 수정](User_edit)📗|/api/t/user/edit|POST|o|
-|[회원 탈퇴](User_delete)|/api/t/user/delete|DELETE|o|
+|[회원 탈퇴](User_delete)📗|/api/t/user/delete|DELETE|o|
 |[회원 이메일 찾기](User_findEmail)📗| /api/user/id-finding|POST|x|
 |[회원 비밀번호 찾기](User_findPw)📗|/api/user/pw-finding|POST|x|
 |[회원 주소정보 조회](User_addressInfo)📗|/api/t/user/address|GET|o|

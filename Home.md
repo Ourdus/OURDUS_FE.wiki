@@ -1,6 +1,6 @@
-📗 = Donghyeon
-📕 = Sol
-📘 = JaeWoo
+📗( Donghyeon )
+📕 ( Sol )
+📘 ( JaeWoo )
 
 
 ### 👯‍♀️ 유저

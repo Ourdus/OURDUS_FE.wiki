@@ -109,7 +109,7 @@
 
 |Function|URL|Method|Token|
 |--------|---|------|-----|
-|[온라인 클래스 전체 조회]📗(viewAllOC)|/api/oc|GET|x|
+|[온라인 클래스 전체 조회](viewAllOC)📗|/api/oc|GET|x|
 |[특정 온라인 클래스 가져오기](viewOneOC)📕|/api/oc/{class_id}|GET|x|
 |[온라인 클래스 추가](saveOC)|/api/t/oc/new|POST|o|
 |[온라인 클래스 수정](modifyOC)|/api/t/oc/{class_id}/edit|POST|o|
